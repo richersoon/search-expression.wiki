@@ -11,7 +11,7 @@ Purchase Item Response:
 {
 	"id": 1,
 	"purchase": {
-		"status": "COMPLETED" //to target this field use searchAnd=foo_bar==COMPLETED
+		"status": "COMPLETED" //to target this field use searchAnd=purchase_status==COMPLETED
 	}
 }
 ```
